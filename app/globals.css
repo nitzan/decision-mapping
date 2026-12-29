@@ -254,10 +254,10 @@ header.site .hd-tabs a[aria-current="page"] { color: var(--c1); font-weight: 700
 .site-footer .foot-cta:hover { filter: brightness(0.95); }
 .foot-cols { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 1.5rem; }
 .foot-group { display: flex; flex-direction: column; gap: 0.55rem; font-size: 0.88rem; }
-.foot-group .foot-h { font-size: 0.66rem; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: rgba(236, 236, 234, 0.45); margin-bottom: 0.2rem; }
+.foot-group .foot-h { font-size: 0.66rem; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: rgba(236, 236, 234, 0.72); margin-bottom: 0.2rem; }
 .site-footer .foot-group a { color: rgba(236, 236, 234, 0.86); width: fit-content; border-bottom: 1px solid transparent; }
 .site-footer .foot-group a:hover { color: #fff; border-bottom-color: var(--accent); }
-.foot-bottom { display: flex; flex-wrap: wrap; align-items: center; gap: 0.5rem 1.4rem; margin-top: 2.75rem; padding-top: 1.1rem; border-top: 1px solid rgba(236, 236, 234, 0.14); font-size: 0.78rem; color: rgba(236, 236, 234, 0.5); }
+.foot-bottom { display: flex; flex-wrap: wrap; align-items: center; gap: 0.5rem 1.4rem; margin-top: 2.75rem; padding-top: 1.1rem; border-top: 1px solid rgba(236, 236, 234, 0.14); font-size: 0.78rem; color: rgba(236, 236, 234, 0.72); }
 .site-footer .foot-bottom a { color: rgba(236, 236, 234, 0.7); }
 .site-footer .foot-bottom a:hover { color: #fff; }
 .foot-top-link { margin-left: auto; }
